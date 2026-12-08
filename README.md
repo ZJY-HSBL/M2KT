@@ -1,6 +1,6 @@
 # M2KT: Multi-Modal Knowledge Transfer for Radiology Report Generation
 
-A deep learning framework for automatic radiology report generation from chest X-ray images, featuring a learned knowledge base with multi-modal alignment and five advanced research directions.
+Chest X-ray report generation experiments with a learned knowledge base and image–text alignment. The repository also includes five experimental extensions.
 
 ---
 
@@ -23,9 +23,9 @@ X-ray Image → Visual Extractor (CNN) → Image Features + Label Prediction
 
 ---
 
-## Five Research Directions
+## Experimental extensions
 
-All code is organized under `innovations/`, each direction self-contained and building upon the shared `models/` and `modules/` foundation.
+Extensions are in `innovations/` and use the shared `models/` and `modules/` code.
 
 ### 1. MLLM-Augmented Evolvable Knowledge Base
 
