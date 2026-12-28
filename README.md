@@ -2,11 +2,9 @@
 
 Chest X-ray report generation experiments with a learned knowledge base and image–text alignment. The repository also includes five experimental extensions.
 
----
+## Baseline architecture
 
-## Overview
-
-This project explores automatic generation of radiology reports from chest X-ray images. The baseline architecture follows an encoder-decoder paradigm with two core mechanisms:
+The encoder–decoder baseline uses two mechanisms:
 
 1. **Learned Knowledge Base** — A learnable memory matrix is updated during training via attention from ground-truth report text, and queried at inference time using predicted clinical labels to retrieve relevant prior knowledge.
 2. **Multi-modal Alignment** — A hinge-based contrastive ranking loss with a label-aware dynamic margin aligns image and text representations in a shared embedding space.
